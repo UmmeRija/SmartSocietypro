@@ -24,12 +24,7 @@ const { authorize } = require("../middleware/roleMiddleware");
 
 // Create booking
 // Resident / Admin
-router.post(
-    "/",
-    protect,
-    authorize("Resident", "Admin"),
-    createBooking
-);
+router.post("/", protect,authorize("Resident", "Admin"), createBooking);
 
 
 // Get all bookings

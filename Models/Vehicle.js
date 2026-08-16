@@ -58,9 +58,6 @@ const vehicleSchema = new mongoose.Schema(
   }
 );
 
-// Indexing for faster search by vehicle number at guard gate
-vehicleSchema.index({ vehicleNumber: 1 });
-
 const Vehicle = mongoose.model('Vehicle', vehicleSchema);
 
 module.exports = Vehicle;

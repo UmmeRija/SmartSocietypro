@@ -35,9 +35,9 @@ const visitorSchema = new mongoose.Schema(
       trim: true
     },
     photo: {
-    type: String,
-    default: ""
-},
+      type: String,
+      default: ""
+    },
     qrCode: {
       type: String, // Data URL ya Image URL string
       default: ''
@@ -63,7 +63,5 @@ const visitorSchema = new mongoose.Schema(
   },
   { timestamps: true }
 );
-
-visitorSchema.index({ gatePassCode: 1 });
 
 module.exports = mongoose.model('Visitor', visitorSchema);
